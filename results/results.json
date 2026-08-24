@@ -1,0 +1,44 @@
+{
+  "gsm8k": {
+    "single_agent_baseline": null,
+    "single_agent_avg_tokens": null,
+    "topologies": [
+      {
+        "topology": "sparse",
+        "accuracy": 0.86,
+        "avg_tokens_per_q": 30748.4,
+        "avg_rounds": 9.8,
+        "avg_rewires": 0.0,
+        "n_correct": 43,
+        "n_runs": 50
+      },
+      {
+        "topology": "random",
+        "accuracy": 0.92,
+        "avg_tokens_per_q": 30341.2,
+        "avg_rounds": 9.8,
+        "avg_rewires": 0.0,
+        "n_correct": 46,
+        "n_runs": 50
+      },
+      {
+        "topology": "small_world",
+        "accuracy": 0.88,
+        "avg_tokens_per_q": 30414.0,
+        "avg_rounds": 10.0,
+        "avg_rewires": 0.0,
+        "n_correct": 44,
+        "n_runs": 50
+      },
+      {
+        "topology": "orthogonal",
+        "accuracy": 0.84,
+        "avg_tokens_per_q": 30498.6,
+        "avg_rounds": 10.0,
+        "avg_rewires": 0.1,
+        "n_correct": 42,
+        "n_runs": 50
+      }
+    ]
+  }
+}
